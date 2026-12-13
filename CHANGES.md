@@ -9,6 +9,13 @@
 
 <!-- towncrier release notes start -->
 
+## 3.1.14 (2026-12-13)
+
+
+### Bug fixes:
+
+- Update dependencies: Bootstrap 5.3.9. @petschki 
+
 ## 3.1.13 (2026-11-08)
 
 
