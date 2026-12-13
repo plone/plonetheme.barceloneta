@@ -9,6 +9,17 @@
 
 <!-- towncrier release notes start -->
 
+## 4.1.3 (2026-12-13)
+
+
+### Internal
+
+- Update Bootstrap to 5.3.9 and refresh the development dependencies.
+  @petschki 
+- Update configuration files @plone 
+- package.json: Synchronize tinymce version with Mockup (8.11.1).
+  @petschki 
+
 ## 4.1.2 (2026-11-09)
 
 
