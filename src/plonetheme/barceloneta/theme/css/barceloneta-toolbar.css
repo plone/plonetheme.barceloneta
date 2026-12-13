@@ -511,7 +511,7 @@ a > #edit-zone code {
 }
 #edit-zone ::-webkit-datetime-edit-fields-wrapper,
 #edit-zone ::-webkit-datetime-edit-text,
-#edit-zone ::-webkit-datetime-edit-minute,
+#edit-zone ::-webkit-datetime-edit-minute-field,
 #edit-zone ::-webkit-datetime-edit-hour-field,
 #edit-zone ::-webkit-datetime-edit-day-field,
 #edit-zone ::-webkit-datetime-edit-month-field,
